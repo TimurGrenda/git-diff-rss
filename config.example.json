@@ -1,0 +1,10 @@
+{
+  "outputDir": "./feeds",
+  "cacheDir": "./cache",
+  "maxCommits": 25,
+  "maxDiffBytes": 200000,
+  "repos": [
+    { "owner": "your-org", "repo": "your-private-repo", "branch": "master", "title": "Repo name" },
+    { "owner": "your-org", "repo": "your-private-repo" }
+  ]
+}

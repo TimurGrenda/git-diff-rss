@@ -1,0 +1,18 @@
+{
+  "name": "git-diff-rss",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn GitHub commit history into Atom feeds whose entries contain the full inline diff.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
